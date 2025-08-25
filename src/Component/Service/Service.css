@@ -1,0 +1,86 @@
+.jumpdown-install{
+  background: #fff;
+    display: flex
+;
+    justify-content: center;
+    height: 50px;
+    width: 50px;
+    align-items: center;
+    border-radius: 100%;
+        position:absolute;
+        bottom: -70%;
+
+}
+.jumpdown-install a{
+  color: black;
+  font-size: 20px;
+}
+.heading{
+    margin: 100px;
+}
+.install{
+    background-color: black;
+}
+.install p{
+    color: white;
+    font-size: 18px;
+}
+.operation{
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    padding: 20px;
+    gap: 20px;
+}
+.operation h2{
+    font-size: 50px;
+}
+.operation-left{
+    border-right: dotted;
+    padding-right: 50px;
+    height: 400px;
+}
+.operation-right{
+    padding-left: 20px;
+}
+@media(max-width:992px){
+     .heading {
+    margin: 50px 20px;
+    text-align: justify;
+  }
+
+      .operation {
+    flex-direction: column;
+    align-items: center;
+  }
+   .operation-left {
+    border-right: none;
+
+    padding-right: 0;
+    padding-bottom: 20px;
+    height: auto;
+    text-align: justify;
+  }
+    .operation-right {
+    padding-left: 0;
+    padding-top: 20px;
+    text-align: justify;
+
+  }
+
+  .operation h2 {
+    font-size: 35px;
+  }
+
+
+}
+@media (max-width: 480px){
+      .heading {
+    margin: 30px 10px;
+    font-size: 20px;
+  }
+
+  .operation h2 {
+    font-size: 28px;
+  }
+}

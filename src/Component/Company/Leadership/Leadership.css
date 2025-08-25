@@ -1,0 +1,210 @@
+.leadership{
+    text-align: center;
+    margin-top: 80px;
+     padding: 0 20px;
+}
+
+.leadership .row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.leadership .col-3{
+    border: 1px solid grey;
+    border-radius: 20px;
+    width: 280px;
+    margin: 15px;
+    padding: 0px;
+    transition: 0.3s ease;
+}
+.leadership h1{
+    font-size: 60px;
+    margin-bottom: 80px;
+}
+.leadership img {
+  width: 100%;
+  border-radius: 20px;
+  opacity: 0.4;
+  transition: opacity 0.3s;
+}
+.leadership img:hover{
+    opacity: 1;
+}
+.leadership h4{
+    margin-top: 20px;
+    font-size: 20px;
+}
+.leadership button {
+  margin-bottom: 20px;
+  border-radius: 20px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+.mission {
+  position: relative;
+  width: 100%;
+  height: 400px; 
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 80px;
+}
+
+.mission-back, .built-back{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.mission-back video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.3;
+}
+
+.mission-front {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #fff;
+  padding: 20px;
+  max-width: 900px;
+}
+
+.mission-front h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.mission-front p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+.build{
+    position: relative;
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+.build {
+    margin-top: 80px;
+  position: relative;
+  width: 100%;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.build-back {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.build-back img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.build-front {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #fff;
+}
+
+.build-front h3 {
+  font-size:40px;
+  margin-bottom: 20px;
+}
+
+.build-front button {
+  background:white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.build-front button:hover {
+  background-color: rgb(36, 91, 244);
+  color: white;
+}
+
+.build-front button a {
+  color: black;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+}
+@media (max-width: 1200px) {
+  .leadership h1 {
+    font-size: 50px;
+  }
+}
+
+@media (max-width: 992px) {
+  .leadership h1 {
+    font-size: 40px;
+  }
+
+  .mission-front h1,
+  .build-front h3 {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .leadership .col-3 {
+    width: 45%;
+  }
+
+  .mission-front p {
+    font-size: 16px;
+  }
+
+  .build-front h3 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 576px) {
+  .leadership h1 {
+    font-size: 32px;
+    margin-bottom: 40px;
+  }
+
+  .leadership .col-3 {
+    width: 90%;
+  }
+
+  .mission-front h1 {
+    font-size: 26px;
+  }
+
+  .mission-front p {
+    font-size: 14px;
+  }
+
+  .build-front h3 {
+    font-size: 24px;
+  }
+
+  .build-front button {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+}

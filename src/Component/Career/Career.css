@@ -1,0 +1,39 @@
+
+.career-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.2;
+    background-image: url("../../assets/career.jpeg");
+    background-size: cover;       
+    background-position: center;  
+    background-repeat: no-repeat;
+    z-index: -1;                   
+}
+.career-btn a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: 600;
+}
+.career-btn button{
+    padding:  10px 40px;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+@media(max-width:768px){
+    .career-btn a{
+    font-size: 16px;
+    font-weight: 600;
+}
+.career-btn button{
+    padding:  10px 20px;
+
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+}
