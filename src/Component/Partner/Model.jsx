@@ -84,9 +84,9 @@ const Model = () => {
          
                 </div>
               </div>
-            <div className='world'>
+            <div className='world container'>
   <h1>World Class Training and Support</h1>
-  <div className="row justify-content-center g-4">
+  <div className="row justify-content-center">
 
     <div className='col-lg-4 col-md-6 col-sm-12'>
       <div className='world-content1'>

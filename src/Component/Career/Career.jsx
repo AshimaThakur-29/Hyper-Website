@@ -17,7 +17,7 @@ const Career = () => {
             <p>At Hyper Solutions, we’re not just looking for employees; we’re seeking trailblazers who are passionate about innovation and committed to excellence. </p>
             <div className='career-btn'>
 
-              <button><Link>Explore Open Positions</Link></button>
+              <button><Link to = "/Partner">Explore Partner</Link></button>
 
             </div>
             <div className='jumpdown'>

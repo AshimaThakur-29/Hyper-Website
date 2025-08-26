@@ -19,12 +19,13 @@ const App = () => {
 
         <Route path="/Product" element={<Product />}></Route>
         <Route path="/" element={<Partner />} ></Route>
+          <Route path="/Partner" element={<Partner />} ></Route>
         <Route path="/Service" element={<Service />} ></Route>
         <Route path="/Form" element={<Form />} ></Route>
         <Route path="/Company" element={<Company />} ></Route>
         <Route path="/News" element={<News />} ></Route>
         <Route path="/leader" element={<Leader />} ></Route>
-         <Route path="/Career" element={<Career />} ></Route>
+        <Route path="/Career" element={<Career />} ></Route>
       </Routes>
 
     </BrowserRouter>

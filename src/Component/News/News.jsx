@@ -2,7 +2,7 @@ import React from 'react'
 import "./News.css";
 import { FaArrowDown } from "react-icons/fa6";
 import vedio from "../../assets/bg-vedio2.mp4";
-// import Resource from './Resource.jsx';
+ import Resource from './Resource.jsx';
 import Footer from '../footer/Footer.jsx';
 
 const News = () => {
@@ -36,7 +36,7 @@ const News = () => {
             </div>
         </div>
         </div>
-{/* <Resource/> */}
+<Resource/> 
 <Footer/>
         </>
     )
