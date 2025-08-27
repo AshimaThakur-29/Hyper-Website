@@ -65,7 +65,7 @@
     font-size: 14px;
   }
   .resource-item{
-    height: 450px;
+    height:auto;
   }
 }
 
@@ -91,9 +91,12 @@
   .resource-item h5 {
     font-size: 14px;
   }
-  
+
 
   .resource-item p {
     font-size: 12px;
+  }
+  .resource-item{
+    height: 200px;
   }
 }
