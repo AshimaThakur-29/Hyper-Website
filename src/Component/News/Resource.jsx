@@ -16,24 +16,24 @@ import image12 from "../../assets/new12.png";
 const Resource = () => {
   const items = [
     { role: "Hyper Solutions Joins NEMA, Advancing Role in Shaping the Future of Electrical Manufacturing", img: image1, about: "Hyper Solutions Joins NEMA, Advancing Role in Shaping the Future of Electrical Manufacturing" },
-    { role: "Employee Spotlight – Allen Miotke", img: image2, about: "Meet Allen Miotke, our Director of Automation Engineering at Hyper Solutions! With a background in transformer design, CAD engineering, and operations leadership, Allen brings system-level thinking, sharp problem-solving, and a whole lot of momentum to everything he builds." },
+    { role: "Employee Spotlight – Allen Miotke", img: image2, about: "Meet Allen Miotke, our Director of Automation Engineering at Hyper Solutions! With a background in transformer design, CAD engineering, and operations leadership, Allen brings system-level thinking." },
     { role: "Employee Spotlight – Karla Dickson", img: image3, about: "Meet Karla Dickson, our Planning Manager at Hyper Solutions! From her early passion for manufacturing to her focus on planning and process, Karla brings structure, clarity, and momentum to everything she touches." },
     { role: "Hyper Solutions Achieves ISO 9001-2015 Certification", img: image4, about: "Hyper Solutions Achieves ISO 9001-2015 Certification, Setting a New Benchmark for Quality & Operational Excellence" },
-    { role: "Empowering Innovation and Progress in the Data Center Industry", img: image5, about: "Hyper Solutions is proud to lead innovation in the data center industry by harnessing untapped potential across industries, staying true to our “Made in America” commitment, and aligning with national initiatives for progress." },
-    { role: "Employee Spotlight – Allen Miotke", img: image6, about: "Meet Allen Miotke, our Director of Automation Engineering at Hyper Solutions! With a background in transformer design, CAD engineering, and operations leadership, Allen brings system-level thinking, sharp problem-solving, and a whole lot of momentum to everything he builds." },
+    { role: "Empowering Innovation and Progress in the Data Center Industry", img: image5, about: "Hyper Solutions is proud to lead innovation in the data center industry by harnessing untapped potential across industries, staying true to our “Made in America”." },
+    { role: "Employee Spotlight – Allen Miotke", img: image6, about: "Meet Allen Miotke, our Director of Automation Engineering at Hyper Solutions! With a background in transformer design, CAD engineering, and operations leadership, Allen brings system-level thinking." },
     { role: "Employee Spotlight – Erica Harding", img: image7, about: "Today, we’re proud to highlight Erica Harding, Supply Chain Specialist at Hyper Solutions! Explore Erica’s path and her contributions to our success." },
-    { role: "Matthew Caldwell Joins Hyper Solutions as Director of Hyperscale Accounts!", img: image8, about: "Hyper Solutions, a leading private manufacturer of mission-critical infrastructure solutions for data centers, is honored to announce the designation of Matthew Caldwell as Director of Hyperscale Accounts." },
+    { role: "Matthew Caldwell Joins Hyper Solutions as Director of Hyperscale Accounts!", img: image8, about: "Hyper Solutions, a leading private manufacturer of mission-critical infrastructure solutions for data centers, is honored to announce the designation.." },
     { role: "Employee Spotlight – Emily Hill", img: image9, about: "Today, we’re proud to highlight Ella Lacks, AP Accountant at Hyper Solutions! Explore Ella’s path and her contributions to our success." },
-    { role: "Empowering Innovation and Progress in the Data Center Industry", img: image10, about: "Hyper Solutions is proud to lead innovation in the data center industry by harnessing untapped potential across industries, staying true to our “Made in America” commitment, and aligning with national initiatives for progress." },
-    { role: "Employee Spotlight – Allen Miotke", img: image11, about: "Meet Allen Miotke, our Director of Automation Engineering at Hyper Solutions! With a background in transformer design, CAD engineering, and operations leadership, Allen brings system-level thinking, sharp problem-solving, and a whole lot of momentum to everything he builds." },
-    { role: "Employee Spotlight – Karla Dickson", img: image12, about: "Meet Karla Dickson, our Planning Manager at Hyper Solutions! From her early passion for manufacturing to her focus on planning and process, Karla brings structure, clarity, and momentum to everything she touches." },
+    { role: "Empowering Innovation and Progress in the Data Center Industry", img: image10, about: "Hyper Solutions is proud to lead innovation in the data center industry by harnessing untapped potential across industries, staying true to our “Made in America” commit." },
+    { role: "Employee Spotlight – Allen Miotke", img: image11, about: "Meet Allen Miotke, our Director of Automation Engineering at Hyper Solutions! With a background in transformer design, CAD engineering, and operations leadership, Allen brings system-level." },
+    { role: "Employee Spotlight – Karla Dickson", img: image12, about: "Meet Karla Dickson, our Planning Manager at Hyper Solutions! From her early passion for manufacturing to her focus on planning and process, Karla brings structure." },
   ];
 
   return (
     <div className="resource container my-5">
       <div className="row g-4">
         {items.map((item, index) => (
-          <div key={index} className="col-3">
+          <div key={index} className="col-12 col-sm-6 col-md-4 col-lg-3">
             <div className="resource-item">
               <img src={item.img} alt={item.role} />
               <h5>{item.role}</h5>
